@@ -1,0 +1,9 @@
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\obj\Debug\CleanPartners.csproj.AssemblyReference.cache
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\obj\Debug\CleanPartners.Properties.Resources.resources
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\obj\Debug\CleanPartners.csproj.GenerateResource.cache
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\obj\Debug\CleanPartners.csproj.CoreCompileInputs.cache
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\bin\Debug\CleanPartners.exe.config
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\bin\Debug\CleanPartners.exe
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\bin\Debug\CleanPartners.pdb
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\obj\Debug\CleanPartners.exe
+C:\Users\Алексей\Desktop\УП Демо\Демо\CleanPartners\CleanPartners\obj\Debug\CleanPartners.pdb

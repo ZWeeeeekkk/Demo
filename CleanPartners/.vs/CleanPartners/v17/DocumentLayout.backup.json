@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\costcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\costcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\costcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\costcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\costcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\costcalculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\costcalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\costcalculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\servicehistoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\servicehistoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\servicehistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\servicehistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\servicehistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\servicehistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\partnereditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\partnereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\u0435\u0439\\desktop\\\u0443\u043F \u0434\u0435\u043C\u043E\\\u0434\u0435\u043C\u043E\\cleanpartners\\cleanpartners\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA49806-BD90-446E-8222-77C4436F81AF}|CleanPartners\\CleanPartners.csproj|solutionrelative:cleanpartners\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CostCalculationForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculationForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\CostCalculationForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculationForm.Designer.cs",
+              "RelativeToolTip": "CleanPartners\\CostCalculationForm.Designer.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAIwFQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:00:51.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CostCalculationForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculationForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\CostCalculationForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculationForm.cs",
+              "RelativeToolTip": "CleanPartners\\CostCalculationForm.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwDgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:00:24.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CostCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculationForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\CostCalculationForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPartners\\CostCalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:00:21.773Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CostCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculator.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\CostCalculator.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\CostCalculator.cs",
+              "RelativeToolTip": "CleanPartners\\CostCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:55:00.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceHistoryForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\ServiceHistoryForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\ServiceHistoryForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\ServiceHistoryForm.Designer.cs",
+              "RelativeToolTip": "CleanPartners\\ServiceHistoryForm.Designer.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:59:58.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceHistoryForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\ServiceHistoryForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\ServiceHistoryForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\ServiceHistoryForm.cs",
+              "RelativeToolTip": "CleanPartners\\ServiceHistoryForm.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvzcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:59:49.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\ServiceHistoryForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\ServiceHistoryForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\ServiceHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPartners\\ServiceHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:59:47.445Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PartnerEditForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\PartnerEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\PartnerEditForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\PartnerEditForm.Designer.cs",
+              "RelativeToolTip": "CleanPartners\\PartnerEditForm.Designer.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAIwPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:57:08.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\MainForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\MainForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\MainForm.cs",
+              "RelativeToolTip": "CleanPartners\\MainForm.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwIMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T07:46:34.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\MainForm.Designer.cs",
+              "RelativeToolTip": "CleanPartners\\MainForm.Designer.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAIwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:23:23.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\PartnerEditForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPartners\\PartnerEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:34:32.758Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\PartnerEditForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\PartnerEditForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\PartnerEditForm.cs",
+              "RelativeToolTip": "CleanPartners\\PartnerEditForm.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAIwLMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:34:46.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\MainForm.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\MainForm.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "CleanPartners\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T07:45:46.058Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\Database.cs",
+              "RelativeDocumentMoniker": "CleanPartners\\Database.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\u0435\u0439\\Desktop\\\u0423\u041F \u0414\u0435\u043C\u043E\\\u0414\u0435\u043C\u043E\\CleanPartners\\CleanPartners\\Database.cs",
+              "RelativeToolTip": "CleanPartners\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T07:46:56.178Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
